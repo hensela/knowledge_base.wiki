@@ -37,7 +37,7 @@ Therefore, we obtain the expression
 $$\frac{\partial \mathcal{L}}{\partial \theta_i} = \frac{\partial \mathcal{L}}{\partial x_k}\frac{\partial \mathcal{f_k(x_k,\theta_k)}}{\partial \theta_k}\cdots\frac{\partial \mathcal{f_1(x_1,\theta_1)}}{\partial \theta_1} ,$$
 
 which on can use to calculate the gradient of $\mathcal{L}$ w.r.t. the parameters via back-propagation.
-First one has to do a forward-pass, i.e. for $i=1,\ldots,k$ we calculate $x_{i+1}  := f_i(x_i, \theta_i)$.
+First, one has to do a forward-pass, i.e. for $i=1,\ldots,k$ we calculate $x_{i+1}  := f_i(x_i, \theta_i)$.
 For the back-propagation we set $u_{k+1} := 1$ and do the compute the following for $i=k,\ldots,1$:
 
 $`\begin{aligned}
