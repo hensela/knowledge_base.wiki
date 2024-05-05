@@ -1,6 +1,7 @@
 * [[Home|Home]]
 * ML Knowledge
   * Algorithms
+    * [[Backpropagation|Backpropagation]]
     * [[Supervised Learning|Supervised Learning]]
     * [[Tree-based Ensemble Methods|Tree-based Ensemble Methods]]
     * [[Unsupervised Learning|Unsupervised Learning]]
