@@ -8,9 +8,9 @@ This gradient is then typically passed to a gradient-based optimization algorith
 
 Let $f = f_k\circ \ldots f_1\colon \mathbb{R}^n\to \mathbb{R}^m$ be a function. Via the chain-rule, it's derivative, or Jacobian, $J_{f,x}\in\mathbb{R}^{m\times n}$ can be expressed as
 
-$`\begin{aligned}
+$\begin{equation}
 J_{f,x} = J_{f_k,x_k} \circ \ldots J_{f_1,x_1}\in\mathbb{R}^{m\times n},
-\end{aligned}`$ 
+\end{equation}$ 
 where $x_1 := x $, $x_i  := f_{i-1}(x_{i-1})$ and $J_{f_i,x_i}\in\mathbb{R}^{m_i\times m_{i-1}$ for $ i = 2, \ldots, k$.
 There are two options to compute $J_{f,x}$.
 One can either compute $J_{f,x}$ *column-wise* in a *forward* manner, i.e. from the right, by calculating
