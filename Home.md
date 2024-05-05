@@ -25,7 +25,7 @@
   * Uplift modeling (X-learner, T-learner, etc.)
   * [Lifetime value modeling via BG/NBD](https://towardsdatascience.com/customer-lifetime-value-estimation-via-probabilistic-modeling-d5111cb52dd)
 * Deep learning:
-  * Summary of backpropagation
+  * <s>Summary of backpropagation</s>
   * Different activation functions and their use-cases and pros/cons
   * Attention
   * Autoencoders
