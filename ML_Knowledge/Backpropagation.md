@@ -1,7 +1,7 @@
 ## Backpropagation
 
 Resources:
-- Murphy - Probabilistic Machine Learning: An introduction; Chapter 13.3 (https://probml.github.io/pml-book/book1.html)
+- [Murphy - Probabilistic Machine Learning: An introduction](https://probml.github.io/pml-book/book1.html); Chapter 13.3
 
 The **backpropagation** algorithm is used to compute the gradient of the loss function w.r.t. the parameters of the neural network in each layer.
 This gradient is then typically passed to a gradient-based optimization algorithm.
@@ -48,4 +48,4 @@ u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\p
 Finally, one obtains $\mathcal{L}(x) = x_{k+1}$, $\nabla_x\mathcal{L} = u_1$ and $\nabla_{\theta_i}\mathcal{L}$ for $i = 1,\ldots, k$
 
 This is the back-propagation algorithm for a simple multi-layer perceptron!
-This concept can be extended to more general situations, where, instead of a simple feed-forward network, the underlying network has the structure of a *directed acyclic graph* (for more details see chapter 13.4 of the referenced book by Myrphy).
+This concept can be extended to more general situations, where, instead of a simple feed-forward network, the underlying network has the structure of a *directed acyclic graph* (for more details see chapter 13.4 of the referenced book by Murphy).
