@@ -42,7 +42,7 @@ For the back-propagation we set $u_{k+1} := 1$ and do the compute the following 
 
 $`\begin{aligned}
 g_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial \theta_i}\\
-u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\partial x_k}{\partial x_k}\cdots \frac{\partial x_i}{\partial x_i}
+u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\partial x_{k+1}}{\partial x_k}\cdots \frac{\partial x_{i+1}}{\partial x_i}
 \end{aligned}`$
 
 Finally, one obtains $\mathcal{L}(x) = x_{k+1}$, $\nabla_x\mathcal{L} = u_1$ and $\nabla_{\theta_i}\mathcal{L}$ for $i = 1,\ldots, k$
