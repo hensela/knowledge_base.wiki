@@ -29,12 +29,12 @@ E.g. assuming $m=1, k=3, n=m_1=m_2=m_3$, the cost of forward computation is $\ma
 Since the loss function in deep-learning is typically scalar-valued, *back-propagation* is used to compute its gradient with respect to the weights (i.e. parameters) of the network, for a given input.
 Note, of course the input itself has to fist be forward-propagated through the network (without differentiation) to start with.
 
-Consider now $F = f_k\circ\ldots\circ f_1:\mathbb{R}^n \to \mathbb{R}$ to be a neural-network with loss function $L:\mathbb{R}^n\to\mathbb{R}$ and let
+Consider now $F = f_k\circ\cdots\circ f_1:\mathbb{R}^n \to \mathbb{R}$ to be a neural-network with loss function $L:\mathbb{R}^n\to\mathbb{R}$ and let
 $\mathcal{L} := L\circ F$.
 In contrast to the previous case, $F$ depends on learnable parameters $\theta$, as well as on the input $x$, i.e. $x_{i+1}=f_i(x_i, \theta_i)$.
 Therefore, we obtain the expression
 
-$$\frac{\partial \mathcal{L}}{\partial \theta_i} = \frac{\partial \mathcal{L}}{\partial x_k}\frac{\partial \mathcal{f_k(x_k,\theta_k)}}{\partial \theta_k}\circ\ldots\circ\frac{\partial \mathcal{f_1(x_1,\theta_1)}}{\partial \theta_1} ,$$
+$$\frac{\partial \mathcal{L}}{\partial \theta_i} = \frac{\partial \mathcal{L}}{\partial x_k}\frac{\partial \mathcal{f_k(x_k,\theta_k)}}{\partial \theta_k}\cdot\ldots\cdot\frac{\partial \mathcal{f_1(x_1,\theta_1)}}{\partial \theta_1} ,$$
 
 which on can use to calculate the gradient of $\mathcal{L}$ w.r.t. the parameters via back-propagation.
 First one has to do a forward-pass, i.e. for $i=1,\ldots,k$ we calculate $x_{i+1}  := f_i(x_i, \theta_i)$.
@@ -42,7 +42,7 @@ For the back-propagation we set $u_{k+1} := 1$ and do the compute the following 
 
 $`\begin{aligned}
 g_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial \theta_i}\\
-u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\partial x_k}{\partial x_k}\circ\cdots\circ \frac{\partial x_i}{\partial x_i}
+u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\partial x_k}{\partial x_k}\cdot\ldots\cdot \frac{\partial x_i}{\partial x_i}
 \end{aligned}`$
 
 Finally, one obtains $\mathcal{L}(x) = x_{k+1}$, $\nabla_x\mathcal{L} = u_1$ and $\nabla_{\theta_i}\mathcal{L}$ for $i = 1,\ldots, k$
