@@ -24,7 +24,7 @@ $$u^T_i J_{f,x} = u^T_i J_{f_k,x_k} \circ \cdots \circ J_{f_1,x_1},$$
 for $i = 1,\ldots,n$ and the standard basis $u_1,\ldots,u_n$ of $\mathbb{R}^m$.
 
 In case n > m, particularly if $f$ is scalar-valued, the backward calculation is *more efficient*.
-E.g. assuming $m=1, k=3, n=m_1=m_2=m_3$, the cost of forward computation is $\mathcal{O}(n^3)$ and the cost of backward computation is $\mathcal{O}(n^2)$.
+E.g. assuming $m=1, k=3, n=m_1=m_2=m_3$, the cost of forward computation is $\mathcal{O}(n^3)$, however the cost of backward computation is only $\mathcal{O}(n^2)$.
 
 Since the loss function in deep-learning is typically scalar-valued, *back-propagation* is used to compute its gradient with respect to the weights (i.e. parameters) of the network, for a given input.
 Note, of course the input itself has to fist be forward-propagated through the network (without differentiation) to start with.
@@ -45,7 +45,7 @@ g_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial \theta_i}\\
 u^T_i &  := u^T_{i+1}\frac{\partial f_i(x_i, \theta_i)}{\partial x_i} = \frac{\partial x_k}{\partial x_k}\circ\cdots\circ \frac{\partial x_i}{\partial x_i}
 \end{aligned}`$
 
-Finally, one obtains $\mathcal{L}(x) = x_{k+1}$, $\nabla_x\mathcal{L} = u_1$ and $\{\nabla_{\theta_i}\mathcal{L} | i = 1,\ldots, k\}$
+Finally, one obtains $\mathcal{L}(x) = x_{k+1}$, $\nabla_x\mathcal{L} = u_1$ and $\nabla_{\theta_i}\mathcal{L}$ for $i = 1,\ldots, k$
 
 This is the back-propagation algorithm for a simple multi-layer perceptron!
 This concept can be extended to more general situations, where, instead of a simple feed-forward network, the underlying network has the structure of a *directed acyclic graph* (for more details see chapter 13.4 of the referenced book by Myrphy).
