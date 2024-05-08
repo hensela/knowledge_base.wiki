@@ -10,7 +10,7 @@ There are four possible outcomes of an experiment:
 The two error types are:
 - Type I: $H_0$ was _falsely_ rejected \
   "There is no difference, but a difference was detected" 
-- Type II: $H_0$ was failed to be rejected \
+- Type II: $H_0$ was _failed_ to be rejected \
   "There is a difference, but no difference was detected"
 
 
