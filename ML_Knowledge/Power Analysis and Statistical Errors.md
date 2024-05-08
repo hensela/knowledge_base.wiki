@@ -54,6 +54,4 @@ Here's an example of the probability distribution of the four different outcomes
 - There is an 80% <span style="color:green">($1 - \beta$)</span> probability of correctly rejecting $H_0$
 
 
-
-
-https://www.statsmodels.org/stable/stats.html#power-and-sample-size-calculations
+To execute power analyses with Python, the [statsmodels.stats.power](https://www.statsmodels.org/stable/stats.html#power-and-sample-size-calculations) module can be used.
