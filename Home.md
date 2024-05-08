@@ -1,14 +1,16 @@
 **Table of Contents**
 
-* [[Home|Home]]
 * ML Knowledge
-  * Algorithms
-    * [[Backpropagation|Backpropagation]]
-    * [[Supervised Learning|Supervised Learning]]
+  * Supervised Learning
+    * [[Supervised Learning Algorithms|Supervised Learning]]
     * [[Tree-based Ensemble Methods|Tree-based Ensemble Methods]]
-    * [[Unsupervised Learning|Unsupervised Learning]]
     * [[Time-series Forecasting|Time-series Forecasting]]
     * [[Data Transformations|Data Transformations]]
+  * Unsupervised Learning
+    * [[Unsupervised Learning Algorithms|Unsupervised Learning]]
+  * Deep Learning
+    * [[Backpropagation|Backpropagation]]
+    * [[Activation Functions|Activation Functions]]
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
@@ -26,7 +28,7 @@
   * [Lifetime value modeling via BG/NBD](https://towardsdatascience.com/customer-lifetime-value-estimation-via-probabilistic-modeling-d5111cb52dd)
 * Deep learning:
   * <s>Summary of backpropagation</s>
-  * Different activation functions and their use-cases and pros/cons
+  * <s>Different activation functions</s>
   * Attention
   * Autoencoders
   * Generative models

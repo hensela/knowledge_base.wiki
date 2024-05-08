@@ -26,7 +26,7 @@ $$\tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$
 
 ## Rectified Linear Unit (ReLU)
 
-$$ReLU(x) = max(0, x)$$
+$$\text{ReLU}(x) = max(0, x)$$
 
 - Range: $[0, + \infty)$
 - Properties: Simple and computationally efficient. 
@@ -50,7 +50,7 @@ The factor $a$ can either be a constant $<1$, or it can be learned during traini
 
 ## Exponential Linear Unit (ELU)
 
-$`ELU(x) = 
+$`\text{ELU}(x) = 
 \begin{cases}
     x & \text{ if } x > 0\\
     \alpha(e^x - 1) & \text{ if } x \leq 0
@@ -66,7 +66,7 @@ It helps alleviate the vanishing gradient problem and can lead to faster converg
 
 ## Scaled Exponential Linear Unit (SELU)
 
-$`ELU(x) = \lambda \times
+$`\text{SELU}(x) = \lambda \times
 \begin{cases}
     x & \text{ if } x > 0\\
     \alpha(e^x - 1) & \text{ if } x \leq 0

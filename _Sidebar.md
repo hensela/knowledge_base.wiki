@@ -5,7 +5,6 @@
     * [[Tree-based Ensemble Methods|Tree-based Ensemble Methods]]
     * [[Time-series Forecasting|Time-series Forecasting]]
     * [[Data Transformations|Data Transformations]]
-    * 
   * Unsupervised Learning
     * [[Unsupervised Learning Algorithms|Unsupervised Learning]]
   * Deep Learning
