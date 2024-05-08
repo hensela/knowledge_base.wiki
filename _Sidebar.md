@@ -13,7 +13,9 @@
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
+    * [[Model Calibration|Model Calibration]]
   * Statistics
     * [[Power Analysis|Power Analysis and Statistical Errors]]
+    * [[Hypothesis Testing|Hypothesis Testing]]
 * Software Engineering
   * [[Concurrency and parallel computing|Concurrency and parallel computing]]

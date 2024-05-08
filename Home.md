@@ -14,8 +14,10 @@
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
+    * [[Model Calibration|Model Calibration]]
   * Statistics
     * [[Power Analysis|Power Analysis and Statistical Errors]]
+    * [[Hypothesis Testing|Hypothesis Testing]]
 * Software Engineering
   * [[Concurrency and parallel computing|Concurrency and parallel computing]]
 
@@ -26,9 +28,10 @@
   * Overview of different loss functions with their trade-offs
   * Uplift modeling (X-learner, T-learner, etc.)
   * [Lifetime value modeling via BG/NBD](https://towardsdatascience.com/customer-lifetime-value-estimation-via-probabilistic-modeling-d5111cb52dd)
+  * Recommender Systems (e.g. collaborative filtering)
 * Model assessment:
   * Overview of different error metrics with their trade-offs
-  * Calibration metrics
+  * Model calibration
 * Deep learning:
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
