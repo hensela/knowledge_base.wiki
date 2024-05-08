@@ -48,7 +48,7 @@ Here's an example of the probability distribution of the four different outcomes
 
 [[/images/hypothesis_tests.png|Hypothesis Tests]]
 
-- There is a 5% <span style="color:red">($\alpha$)</span> probability of detecting at least a $\pm$10% (=MDE) change when none actually exists (Type I error).
+- There is a 5% <span style="color:red">($\alpha$)</span> probability of detecting at least a $\pm$ 10% (=MDE) change when none actually exists (Type I error).
 - There is a 20% <span style="color:purple">($\beta$)</span> probability of not detecting at least a 10% increase, given that one actually exists (Type II error).
 - There is a 95% ($1 - \alpha$) probability of correctly accepting $H_0$
 - There is an 80% <span style="color:green">($1 - \beta$)</span> probability of correctly rejecting $H_0$
