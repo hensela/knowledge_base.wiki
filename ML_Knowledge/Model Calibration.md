@@ -49,6 +49,7 @@ Instead, we divide the interval $[0, 1]$ into $M$ equispaced bins, where the $i^
 Denote:
 - $B_i$ the set of samples with confidences belonging to the $i^{\text{th}}$ bin
 - $A_i = \frac{1}{|B_i|} \sum_{j \in B_i} \mathbb{1}(\hat{y}_j = y_j)$ the _accuracy_ of bin $B_i$
+- $C_i = \frac{1}{|B_i|} \sum_{j \in B_i} \hat{p}_j$ the average confidence of all samples in bin $B_i$
 
 ### Adaptive Expected Calibration Error (AdaECE)
 
