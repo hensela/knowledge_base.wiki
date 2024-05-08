@@ -24,10 +24,11 @@
 **Ideas for addition:**
 * Supervised learning: 
   * Overview of different loss functions with their trade-offs
-  * Overview of different error metrics with their trade-offs
-  * Calibration metrics
   * Uplift modeling (X-learner, T-learner, etc.)
   * [Lifetime value modeling via BG/NBD](https://towardsdatascience.com/customer-lifetime-value-estimation-via-probabilistic-modeling-d5111cb52dd)
+* Model assessment:
+  * Overview of different error metrics with their trade-offs
+  * Calibration metrics
 * Deep learning:
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
