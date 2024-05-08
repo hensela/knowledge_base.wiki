@@ -33,7 +33,7 @@
   * Ranking systems along with their pitfalls (e.g. position bias)
 * Model assessment:
   * Overview of different error metrics with their trade-offs
-  * Model calibration
+  * <s>Model calibration</s>
 * Deep learning:
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>

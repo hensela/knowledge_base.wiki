@@ -11,7 +11,7 @@ These plots assume independence between the focus feature and the rest of the co
 
 ## Details
 ### Advanced features/remarks 
-We can think of marginalizing as fixing a value for $`x_S^{fixed}`$ and then evaluating $`pd_{X_S}(x_S^{fixed}) \approx \frac{1}{n_\text{samples}} \sum_{i=1}^n f(x_S^{fixed}, x_C^{(i)})`$. However, this implies creating new samples whose coordinates are $`(x_S^{fixed}, x_C^{(i)})`$ instead of the original $`(x_S^{(i)}, x_C^{(i)})`$, which is only meaningful if S features are independent of C ones (if not, some of the created samples may not even be admissible). 
+We can think of marginalizing as fixing a value for $`x_S^{fixed}`$ and then evaluating $`pd_{X_S}(x_S^{fixed}) \approx \frac{1}{n_\text{samples}} \sum_{i=1}^n{f(x_S^{fixed}, x_C^{(i)})}`$. However, this implies creating new samples whose coordinates are $`(x_S^{fixed}, x_C^{(i)})`$ instead of the original $`(x_S^{(i)}, x_C^{(i)})`$, which is only meaningful if S features are independent of C ones (if not, some of the created samples may not even be admissible). 
 
 ### Additional resources/info
 * [sklearn implementation](https://scikit-learn.org/stable/modules/partial_dependence.html)
