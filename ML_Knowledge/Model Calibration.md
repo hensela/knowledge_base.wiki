@@ -4,8 +4,8 @@ In classification problems, calibration refers to the process of ensuring that t
 Models may produce confidences that are poorly calibrated, meaning they are not reliable estimates of the true probabilities.
 
 Let $`\left( x_i, y_i \right)_{i=1}^N`$ be a dataset consisting of $`N`$ samples from a joint distribution $\mathcal{D}(\mathcal{X}, \mathcal{Y})$, where for each sample $i$, $x_i \in \mathcal{X}$ is the input and $y_i \in \mathcal{Y}={1, 2, ..., K}$ is the ground-truth class.
-Let $\hat{p}_{i,y} = f(y | x_i)$ be the confidence that a model $f$ predicts for a class $y$ on a given input $x_i$. 
-The class that $f$ predicts for $x_i$ is computed as $\hat{y}_i = \underset{y \in \mathcal{Y}}{\mathrm{argmax}} \hat{p}_{i,y}$ and the predicted confidence as $\hat{p}_i = \underset{y \in \mathcal{Y}}{\mathrm{max}} \hat{p}_{i,y}$.
+Let $`\hat{p}_{i,y} = f(y | x_i)`$ be the confidence that a model $f$ predicts for a class $y$ on a given input $x_i$. 
+The class that $f$ predicts for $x_i$ is computed as $`\hat{y}_i = \underset{y \in \mathcal{Y}}{\mathrm{argmax}} \hat{p}_{i,y}`$ and the predicted confidence as $`\hat{p}_i = \underset{y \in \mathcal{Y}}{\mathrm{max}} \hat{p}_{i,y}`$.
 
 The model is said to be perfectly calibrated if
 $$\mathbb{P} \left( \hat(y) = y | \hat{p} \right) = \hat{p}, \forall (x, y) \in \mathcal{D}$$
