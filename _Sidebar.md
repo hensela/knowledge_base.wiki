@@ -1,12 +1,16 @@
 * [[Home|Home]]
 * ML Knowledge
-  * Algorithms
-    * [[Backpropagation|Backpropagation]]
-    * [[Supervised Learning|Supervised Learning]]
+  * Supervised Learning
+    * [[Supervised Learning Algorithms|Supervised Learning]]
     * [[Tree-based Ensemble Methods|Tree-based Ensemble Methods]]
-    * [[Unsupervised Learning|Unsupervised Learning]]
     * [[Time-series Forecasting|Time-series Forecasting]]
     * [[Data Transformations|Data Transformations]]
+    * 
+  * Unsupervised Learning
+    * [[Unsupervised Learning Algorithms|Unsupervised Learning]]
+  * Deep Learning
+    * [[Backpropagation|Backpropagation]]
+    * [[Activation Functions|Activation Functions]]
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
