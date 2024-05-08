@@ -24,7 +24,7 @@
 
 
 
-**Ideas for addition:**
+## Ideas for addition
 * Supervised learning: 
   * Overview of different loss functions with their trade-offs
   * Uplift modeling (X-learner, T-learner, etc.)
