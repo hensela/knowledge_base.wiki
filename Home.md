@@ -36,7 +36,7 @@
   * Generative models
   * Multi-armed bandits and reinforcement learning
 * Statistics
-  * Power Analysis and Type I vs Type II errors
+  * <s>Power Analysis and Type I vs Type II errors</s>
   * Summary of different hypothesis tests and when to use them
   * Mixed linear models
   * Causal inference basics
