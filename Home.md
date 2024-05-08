@@ -29,7 +29,8 @@
   * Overview of different loss functions with their trade-offs
   * Uplift modeling (X-learner, T-learner, etc.)
   * [Lifetime value modeling via BG/NBD](https://towardsdatascience.com/customer-lifetime-value-estimation-via-probabilistic-modeling-d5111cb52dd)
-  * Recommender Systems (e.g. collaborative filtering or two-tower architecture in deep learning)
+  * Recommender systems (e.g. collaborative filtering or two-tower architecture in deep learning)
+  * Ranking systems along with their pitfalls (e.g. position bias)
 * Model assessment:
   * Overview of different error metrics with their trade-offs
   * Model calibration
