@@ -42,7 +42,7 @@ To get a numeric error metric, a distance metric of the true and predicted calib
 ### Expected Calibration Error (ECE)
 
 The ECE is formally defined as the expected absolute difference between the model's confidence and its accuracy, i.e.:
-$$ECE = \mathbb{E}_{\hat{p}} = \left[ \left| \mathbb{P}(\hat{y} = y | \hat{p}) - \hat{p} \right| \right]$$
+$$ECE = \mathbb{E}_{\hat{p}} \left[ \left| \mathbb{P}(\hat{y} = y | \hat{p}) - \hat{p} \right| \right]$$
 
 Since we only have finite samples, the ECE cannot in practice be computed using this definition. 
 Instead, we divide the interval $[0, 1]$ into $M$ equispaced bins, where the $i^{\text{th}}$ bin is the interval $(\frac{i-1}{M}, \frac{i}{M}]$.
