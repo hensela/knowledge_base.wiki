@@ -46,7 +46,9 @@ The factor $a$ can either be a constant $<1$, or it can be learned during traini
 
 - Range: $(-\infty, +\infty)$
 - Properties: It addresses the dying ReLU problem by allowing a small, positive gradient when the input is negative, thus ensuring that neurons are not completely inactive.
-
+- Negative $\alpha$: Theoretically feasible, however this is a less conventional choice and may complicate the interpretation of network behaviour and may make it harder to tune hyperparameters effectively.
+  Introducing negative $\alpha$'s would result in positive outputs for negative inputs, introducing a different type of non-linearity.
+  Furthermore, it would result in negative gradients for negative inputs, which could lead to different optimization behaviors compared to positive $\alpha$'s.
 
 ## Exponential Linear Unit (ELU)
 
