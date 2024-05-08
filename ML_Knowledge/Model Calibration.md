@@ -3,13 +3,18 @@
 In classification problems, calibration refers to the process of ensuring that the output confidences of a model reflect the true likelihood of the predicted outcomes.
 Models may produce confidences that are poorly calibrated, meaning they are not reliable estimates of the true probabilities.
 
-Let $Y$ be the observed class label and $\hat{Y}$ the predicted label with confidence $\hat{P}$.
-A model is said to be perfectly calibrated if
-$$\mathbb{P} \left( \hat(Y) = Y | \hat{P} = p \right) = p, \forall p \in [0, 1]$$
+Let $(x_i, y_i)_{i=1}^N$ be a dataset consisting of $N$ samples from a joint distribution $\mathcal{D}(\mathcal{X}, \mathcal{Y})$, where for each sample $i$, $x_i \in \mathcal{X}$ is the input and $y_i \in \mathcal{Y}={1, 2, ..., K}$ is the ground-truth class.
+Let $\hat{p}_{i,y} = f(y | x_i)$ be the confidence that a model $f$ predicts for a class $y$ on a given input $x_i$. 
+The class that $f$ predicts for $x_i$ is computed as $\hat{y}_i = \underset{y \in \mathcal{Y}}{\mathrm{argmax}} \hat{p}_{i,y}$ and the predicted confidence as $\hat{p}_i = \underset{y \in \mathcal{Y}}{\mathrm{max}} \hat{p}_{i,y}$.
+
+The model is said to be perfectly calibrated if
+$$\mathbb{P} \left( \hat(y) = y | \hat{p} \right) = \hat{p}, \forall (x, y) \in \mathcal{D}$$
+
+i.e. the probability of the predicted class is correct.
 
 In multi-class classification problems there are also stricter notions of calibration, requiring each class confidence to be well-calibrated, not just the confidence of the predicted class.
 
-Note that it is impossible to measure model calibration exactly due to the continuous nature of $\hat{P}$.
+Note: In practice it's impossible to measure model calibration exactly due to the continuous nature of $\hat{p}$ and only having finitely many samples.
 
 
 ## Calibration Assessment
@@ -36,8 +41,14 @@ To get a numeric error metric, a distance metric of the true and predicted calib
 
 ### Expected Calibration Error (ECE)
 
+The ECE is formally defined as the expected absolute difference between the model's confidence and its accuracy, i.e.:
+$$ECE = \mathbb{E}_{\hat{p}} = \left[ \left| \mathbb{P}(\hat{y} = y | \hat{p}) - \hat{p} \right| \right]$$
 
-
+Since we only have finite samples, the ECE cannot in practice be computed using this definition. 
+Instead, we divide the interval $[0, 1]$ into $M$ equispaced bins, where the $i^{\text{th}}$ bin is the interval $(\frac{i-1}{M}, \frac{i}{M}$.
+Denote:
+- $B_i$ the set of samples with confidences belonging to the $i^{\text{th}}$ bin
+- $A_i = \frac{1}{|B_i|} \sum_{j \in B_i} \mathbb{1}(\hat{y}_j = y_j))$ the _accuracy_ of bin $B_i$
 
 ### Adaptive Expected Calibration Error (AdaECE)
 
