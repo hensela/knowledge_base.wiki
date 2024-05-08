@@ -14,6 +14,8 @@
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
+  * Statistics
+    * [[Power Analysis|Power Analysis and Statistical Errors]]
 * Software Engineering
   * [[Concurrency and parallel computing|Concurrency and parallel computing]]
 
@@ -34,7 +36,7 @@
   * Generative models
   * Multi-armed bandits and reinforcement learning
 * Statistics
-  * Type I vs Type II errors
+  * Power Analysis and Type I vs Type II errors
   * Summary of different hypothesis tests and when to use them
   * Mixed linear models
   * Causal inference basics

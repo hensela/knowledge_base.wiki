@@ -13,5 +13,7 @@
   * Model Assessment
     * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
     * [[Shapley values|Shapley values]]
+  * Statistics
+    * [[Power Analysis|Power Analysis and Statistical Errors]]
 * Software Engineering
   * [[Concurrency and parallel computing|Concurrency and parallel computing]]
