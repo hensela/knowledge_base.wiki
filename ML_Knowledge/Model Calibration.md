@@ -19,12 +19,27 @@ Note: In practice it's impossible to measure model calibration exactly due to th
 
 ## Calibration Assessment
 
-### Reliability Diagram
+### Visual Methods
+
+#### Reliability Diagram
 
 In a reliability diagram, the predicted confidences are divided into equal-length bins, and the average predicted confidence within each bin is plotted (x-axis) against the observed frequency of the outcome being positive (i.e. mean of the ground truth) within that bin (y-axis). 
 A perfectly calibrated model would produce a reliability diagram where the points fall along the diagonal line. 
 
 For a numeric error metric, a distance metric of the reliability curve to the ideal diagonal curve can be computed (e.g. sum of absolute differences).
+
+#### Calibration Curves
+
+This is similar to a reliability diagram, except that it separates a curve for the predicted confidences.
+
+Similar as for the reliability diagram, the predicted confidences are sorted ascending and divided into equal-sized bins (x-axis).
+Note that here the bins don't necessarily have the same length, but rather they contain (approximately) the same number of observations.
+The corresponding ground truth values are sorted based on the predicted confidences as well, i.e. using the sorted indices of the predicted confidences.
+On the y-axis, the average predicted confidence and ground truth within each bin is plotted, resulting in one curve for the predicted values and one curve for the ground truth values.
+(The reliability diagram involves only the latter curve related to the ground truth values.)
+
+To get a numeric error metric, a distance metric of the true and predicted calibration curve can be applied (e.g. sum of absolute differences).
+The result then is equivalent to the AdaECE (see below).
 
 ### Expected Calibration Error (ECE)
 
@@ -48,29 +63,22 @@ $$ECE =  \underset{i \in \{ 1, ..., M \} }{\text{max }} \left| A_i - C_i \right|
 
 ### Adaptive Expected Calibration Error (AdaECE)
 
+One disadvantage of ECE is the uniform bin width. 
+For a trained model, most of the samples lie within the highest confidence bins, and hence these bins dominate the value of the ECE.
+
+For the AdaECE metric, the bin sizes are calculated so as to evenly distribute samples between bins, i.e. the bins $\{ B_i \}_{i \ in \{ 1,...,M \} }$ are chosen such that $\forall i,j: |B_i| = |B_j|$.
+Then:
+$$AdaECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C_i \right| }$$
 
 ### Classwise Expected Calibration Error
 
 
-### Calibration Curves
-
-This is similar to a reliability diagram, except that it separates a curve for the predicted confidences.
-
-Similar as for the reliability diagram, the predicted confidences are sorted ascending and divided into equal-sized bins (x-axis).
-Note that here the bins don't necessarily have the same length, but rather they contain (approximately) the same number of observations.
-The corresponding ground truth values are sorted based on the predicted confidences as well, i.e. using the sorted indices of the predicted confidences.
-On the y-axis, the average predicted confidence and ground truth within each bin is plotted, resulting in one curve for the predicted values and one curve for the ground truth values.
-(The reliability diagram involves only the latter curve related to the ground truth values.)
-
-To get a numeric error metric, a distance metric of the true and predicted calibration curve can be applied (e.g. sum of absolute differences).
-
-**REMARK:** This is a non-standard error-metric that I haven't found in the literature!
-
 
 ## References
+
+- [Paper: Calibrating Deep Neural Networks using Focal Loss](https://proceedings.neurips.cc/paper/2020/file/aeb7b30ef1d024a76f21a1d40e30c302-Paper.pdf)
 - [Medium: Metrics to Measuring Calibration in Deep-Learning](https://medium.com/codex/metrics-to-measuring-calibration-in-deep-learning-36b0b11fe816)
 - [Paper: Measuring Calibration in Deep Learning](https://openaccess.thecvf.com/content_CVPRW_2019/papers/Uncertainty%20and%20Robustness%20in%20Deep%20Visual%20Learning/Nixon_Measuring_Calibration_in_Deep_Learning_CVPRW_2019_paper.pdf)
-- [Paper: Calibrating Deep Neural Networks using Focal Loss](https://proceedings.neurips.cc/paper/2020/file/aeb7b30ef1d024a76f21a1d40e30c302-Paper.pdf)
 - [Blog: Confidence Calibration Problem in Machine Learning](https://dasha.ai/en-us/blog/confidence-calibration-problem-in-machine-learning)
 
 
