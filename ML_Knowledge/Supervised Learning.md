@@ -67,7 +67,7 @@ Three popular choices for $K$ in the SVM literature are:
 <details>
 <summary><b>Details</b></summary>
 
-Training observations $`\left\{ (x(i),y(i)) \right\}_{i=1}^N`$, each of which having $m$ features $x^i = \left( x_1^i,..., x_m^i \right) \in \mathbb{R}^m$.
+Training observations $`\left\{ (x^i,y^i) \right\}_{i=1}^N`$, each of which having $m$ features $x^i = \left( x_1^i,..., x_m^i \right) \in \mathbb{R}^m$.
 We fit a linear regression model:
 
 $$z_i = \theta_0 + \theta_1 x_1^i +...+ \theta_𝑚 x_m^i$$
