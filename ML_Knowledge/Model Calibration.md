@@ -39,7 +39,12 @@ Denote:
 - $C_i = \frac{1}{|B_i|} \sum_{j \in B_i} \hat{p}_j$ the average confidence of all samples in bin $B_i$
 
 The ECE can be approximated as a weighted average of the absolute difference between the accuracy and confidence of each bin: 
-$$ECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C-i \right| }$$
+$$ECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C_i \right| }$$
+
+#### Maximum Calibration Error (MCE)
+
+Similar to the ECE, the MCE is defined as the maximum absolute difference between the accuracy and confidence of each bin:
+$$ECE =  \underset{i \in \{ 1, ..., M \} }{\text{max }} \left| A_i - C_i \right|$$
 
 ### Adaptive Expected Calibration Error (AdaECE)
 
