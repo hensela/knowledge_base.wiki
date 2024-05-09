@@ -83,6 +83,17 @@ In this case, at threshold $t \in [0, 1]$
 Hence, at threshold $t$ it plots a point at $(1-t, \frac{P}{N})$, leading to a horizontal line and AUC-PR of $\frac{P}{N}$.
 </details>
 
+
+### AUC-ROC vs. AUC-PR
+
+1. Class imbalance:
+  - ROC-AUC tends to be less sensitive to class imbalance compared to AUC-PR.
+  - AUC-PR is generally recommended when dealing with highly skewed class distributions, especially when the positive class is rare.
+
+2. Cost considerations:
+  - If false positives and false negatives have similar costs, ROC-AUC may be more appropriate as it considers true positive rate and false positive rate equally.
+  - If minimizing false positives or false negatives is particularly important, AUC-PR may be more suitable as it focuses on precision and recall, which directly relate to false positives and false negatives, respectively.
+
 ### Log-loss / binary cross-entropy 
 
 Reference: [sklearn.metrics.log_loss](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.log_loss.html)
