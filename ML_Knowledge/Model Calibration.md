@@ -66,7 +66,7 @@ $$ECE =  \underset{i \in \{ 1, ..., M \} }{\text{max }} \left| A_i - C_i \right|
 One disadvantage of ECE is the uniform bin width. 
 For a trained model, most of the samples lie within the highest confidence bins, and hence these bins dominate the value of the ECE.
 
-For the AdaECE metric, the bin sizes are calculated so as to evenly distribute samples between bins, i.e. the bins $`\{ B_i \}_{i \ in \{ 1,...,M \} }`$ are chosen such that $`\forall i,j: |B_i| = |B_j|`$.
+For the AdaECE metric, the bin sizes are calculated so as to evenly distribute samples between bins, i.e. the bins $`\{ B_i \}_{i \in \{ 1,...,M \} }`$ are chosen such that $`\forall i,j: |B_i| = |B_j|`$.
 Then:
 $$AdaECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C_i \right| }$$
 
