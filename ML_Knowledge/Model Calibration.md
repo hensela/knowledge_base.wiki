@@ -26,19 +26,6 @@ A perfectly calibrated model would produce a reliability diagram where the point
 
 For a numeric error metric, a distance metric of the reliability curve to the ideal diagonal curve can be computed (e.g. sum of absolute differences).
 
-### Calibration Curves
-
-This is similar to a reliability diagram, except that it separates a curve for the predicted confidences.
-
-Same as for the reliability diagram, the predicted confidences are sorted ascending and divided into equal-length bins (x-axis).
-The corresponding ground truth values are sorted based on the predicted confidences as well, i.e. using the sorted indices of the predicted confidences.
-On the y-axis, the average predicted confidence and ground truth within each bin is plotted, resulting in one curve for the predicted values and one curve for the ground truth values.
-(The reliability diagram involves only the latter curve related to the ground truth values.)
-
-To get a numeric error metric, a distance metric of the true and predicted calibration curve can be applied (e.g. sum of absolute differences).
-
-**REMARK:** I have doubts about this metric, as it seems it may be optimizing for the wrong thing.
-
 ### Expected Calibration Error (ECE)
 
 The ECE is formally defined as the expected absolute difference between the model's confidence and its accuracy, i.e.:
@@ -51,10 +38,28 @@ Denote:
 - $A_i = \frac{1}{|B_i|} \sum_{j \in B_i} \mathbb{1}(\hat{y}_j = y_j)$ the _accuracy_ of bin $B_i$
 - $C_i = \frac{1}{|B_i|} \sum_{j \in B_i} \hat{p}_j$ the average confidence of all samples in bin $B_i$
 
+The ECE can be approximated as a weighted average of the absolute difference between the accuracy and confidence of each bin: 
+$$ECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C-i \right| }$$
+
 ### Adaptive Expected Calibration Error (AdaECE)
 
 
 ### Classwise Expected Calibration Error
+
+
+### Calibration Curves
+
+This is similar to a reliability diagram, except that it separates a curve for the predicted confidences.
+
+Similar as for the reliability diagram, the predicted confidences are sorted ascending and divided into equal-sized bins (x-axis).
+Note that here the bins don't necessarily have the same length, but rather they contain (approximately) the same number of observations.
+The corresponding ground truth values are sorted based on the predicted confidences as well, i.e. using the sorted indices of the predicted confidences.
+On the y-axis, the average predicted confidence and ground truth within each bin is plotted, resulting in one curve for the predicted values and one curve for the ground truth values.
+(The reliability diagram involves only the latter curve related to the ground truth values.)
+
+To get a numeric error metric, a distance metric of the true and predicted calibration curve can be applied (e.g. sum of absolute differences).
+
+**REMARK:** This is a non-standard error-metric that I haven't found in the literature!
 
 
 ## References
