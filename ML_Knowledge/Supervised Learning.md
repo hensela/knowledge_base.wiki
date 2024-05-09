@@ -108,7 +108,7 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 - **Specificity** = $\frac{𝑇𝑁}{𝑇𝑁+𝐹𝑃} = \frac{𝑇𝑁}{\text{actual negatives}}$ \
   Minimizes False Positives (opposite of Recall: switch classes)
 
-- **F1-score** = 2×Precision × RecallPrecision + Recall
+- **F1-score** = $2 \frac{ \text{Precision } \times \text{ Recall}}{\text{Precision } + \text{ Recall}}$
 
 **ROC:** Receiver operating characteristic curve
 - True positive rate:  $TPR = \frac{𝑇𝑃}{𝑇𝑃+𝐹𝑁}$
