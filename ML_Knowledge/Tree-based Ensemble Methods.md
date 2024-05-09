@@ -220,7 +220,7 @@ _XGBoost stands for "Extreme Gradient Boosting"_
   
   The optimization objective for Gradient Boost seen above can be formulated as follows: In the $`m`$-th iteration the $`F_m`$ is found that minimizes the following objective:
 
-  $$\mathcal{L}_m = \sum_{i=1}^N{ L \left( y_i, F_{m-1}(x_i) + F_m(x_i) \right) }$$
+  $$\mathcal{L}_m = \sum_{i=1}^N{ L \left{(} y_i, F_{m-1}(x_i) + F_m(x_i) \right{)} }$$
   
   XGBoost adds regularization terms, leading to the following optimization objective in the $`m`$-th iteration:
 
