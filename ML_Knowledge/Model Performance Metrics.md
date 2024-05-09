@@ -6,7 +6,7 @@
 <summary><b>TBD</b></summary>
 
 For example, but not limited to, the following:
-- MAE vs MSE vs RMSE: when to use which
+- MAE vs MSE vs RMSE: when to use which (e.g. MSE penalizes outliers more than MAE)
 - MAPE
 - SMAPE
 - MALE: mean-log-absolute-error
