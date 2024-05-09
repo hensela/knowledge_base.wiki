@@ -2,7 +2,16 @@
 
 ## Regression
 
-TBD
+<details>
+<summary><b>TBD</b></summary>
+
+For example, but not limited to, the following:
+- MAE vs MSE vs RMSE: when to use which
+- MAPE
+- SMAPE
+- MALE: mean-log-absolute-error
+
+</details>
 
 ## Classification
 
