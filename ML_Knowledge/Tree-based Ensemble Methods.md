@@ -219,9 +219,11 @@ _XGBoost stands for "Extreme Gradient Boosting"_
   In addition to that, like random forests, XGBoost also allows subsampling of features and bootstrapping of training observations, making it less prone to be thrown off by irrelevant features.
   
   The optimization objective for Gradient Boost seen above can be formulated as follows: In the $`m`$-th iteration the $`F_m`$ is found that minimizes the following objective:
+
   $$\mathcal{L}_m = \sum_{i=1}^{N}{L(y_i, F_{m-1}(x_i) + F_m(x_i))}$$
   
   XGBoost adds regularization terms, leading to the following optimization objective in the $`m`$-th iteration:
+
   $$\mathcal{L}_m = \sum_{i=1}^{N}{L(y_i, F_{m-1}(x_i) + F_m(x_i))} + \gamma T_m + \lambda ||\mathbf{w}_m||^2$$
   where:
   - $`\gamma \geq 0`$ is a penalty parameter and $`T_m`$ is the number of leaves in the $`m`$-th tree. Hence, the term $`\gamma T_m`$ is meant to encourage pruning of the tree (i.e. penalize trees with too many leaves)
