@@ -123,6 +123,9 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 
 **AUC-PR:** Area under the precision-recall curve
 
+In the precision-recall curve, the x-axis represents the precision and the y-axis the recall, at different decision-thresholds.
+The goal is to maximize both.
+
 Also known as average precision score, see [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
 
 
