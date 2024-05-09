@@ -165,7 +165,7 @@ _AdaBoost stands for "Adaptive Boosting"_
   - differentiable Loss function $`L(y_i, F(x))`$
   - integer $`M`$ specifying number of iterations
   
-  **Initialization:** Initialize model with a constant value: $`F_0(x) = \underset{\gamma}{argmin} \sum_{i=1}^{N}{L(y_i, \gamma)}`$.
+  **Initialization:** Initialize model with a constant value: $`F_0(x) = \underset{\gamma}{argmin} \sum_{i=1,...,{N}{L(y_i, \gamma)}`$.
   Note that if $`L`$ is the mean squared error (MSE) function (with a factor $`\frac{1}{2}`$), then $`\gamma = \frac{1}{N} \sum_{i=1,...,N}{y_i}`$ is just the average value.
   
   **Iteration:** for $`m = 1,...,M`$
