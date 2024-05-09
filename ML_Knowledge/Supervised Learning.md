@@ -121,11 +121,10 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 - represents the probability that a random positive example is positioned to the "right" of a random negative example
 - it's scale invariant and classification-threshold invariant
 
-**PR_AUC:** Average precision score
+**AUC-PR:** Area under the precision-recall curve
 
-See [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
+Also known as average precision score, see [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
 
-Summarizes the precision-recall curve.
 
 **Log-loss / binary cross-entropy:** see [sklearn.metrics.log_loss](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.log_loss.html)
 
