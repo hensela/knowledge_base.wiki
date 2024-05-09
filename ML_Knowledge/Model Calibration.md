@@ -78,7 +78,7 @@ This can be achieved with a simple classwise extension of the ECE metric.
 
 Denote:
 - $K$ the number of classes
-- $B_{ij}$ the set of sample of class $j$ in bin $i$
+- $B_{ij}$ the set of samples of class $j$ in bin $i$
 - $A_{ij} = \frac{1}{|B_{ij}|} \sum_{k \in B_{ij}}{ \mathbb{1}(j = y_k) }$
 - $C_{ij} = \frac{1}{|B_{ij}|} \sum_{k \in B_{ij}}{ \hat{p}_{kj} }$
 
