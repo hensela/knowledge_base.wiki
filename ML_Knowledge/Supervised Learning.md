@@ -116,6 +116,8 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 - False positive rate:  $FPR = \frac{𝐹𝑃}{𝐹𝑃+𝑇𝑁}$
 - ROC curve plots $FPR$ (x-axis) versus $TPR$ (y-axis) at different classification thresholds
 
+The ROC curve starts at $(0,0)$ (for a decision-threshold of 1, i.e. all samples classified as 0) and ends at $(1,1)$ (for a decision-threshold of 0, i.e. all samples classified as 1).
+
 **AUC:** Area under the curve
 - measures area under the ROC curve, the higher the better (between 0 and 1)
 - represents the probability that a random positive example is positioned to the "right" of a random negative example
@@ -123,10 +125,20 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 
 **AUC-PR:** Area under the precision-recall curve
 
-In the precision-recall curve, the x-axis represents the precision and the y-axis the recall, at different decision-thresholds.
+In the precision-recall curve, the x-axis represents the recall and the y-axis the precision, at different decision-thresholds.
 The goal is to maximize both.
 
-Also known as average precision score, see [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
+The precision-recall curve starts at $(1, \frac{\text{P}}{\text{N}})$  (for a decision-threshold of 0, i.e. all samples classified as 1), where $P$ is the number of actual positive samples and $N$ is the total number of samples. 
+For a decision-threshold of 1 (i.e. all samples classified as 0) the precision is technically undefined, whereas the recall is 1.
+
+Consider a random model that outputs confidences following a uniform distribution in $[0, 1]$.
+In this case, at threshold $t \in [0, 1]$
+- $\text{precision}(t) = \frac{TP}{\text{predicted positives}} = \frac{(1-t)P}{(1-t)N} = \frac{P}{N}$
+- $\text{recall}(t) = \frac{TP}{\text{actual positives}} = \frac{(1-t)P}{P} = 1-t$ 
+
+Hence, at threshold $t$ it plots a point at $(1-t, \frac{P}{N})$, leading to a horizontal line and AUC-PR of $\frac{P}{N}$.
+
+Note: Also known as average precision score, see [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
 
 
 **Log-loss / binary cross-entropy:** see [sklearn.metrics.log_loss](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.log_loss.html)
