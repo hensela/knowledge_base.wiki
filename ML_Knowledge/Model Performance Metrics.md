@@ -69,7 +69,7 @@ Area under the precision-recall curve, a.k.a. average precision score, see [skle
 In the precision-recall curve, the x-axis represents the recall and the y-axis the precision, at different decision-thresholds.
 The goal is to maximize both.
 
-The precision-recall curve starts at $(1, \frac{\text{P}}{\text{N}})$  (for a decision-threshold of 0, i.e. all samples classified as 1), where $P$ is the number of actual positive samples and $N$ is the total number of samples. 
+The precision-recall curve starts at $(0, \frac{\text{P}}{\text{N}})$  (for a decision-threshold of 0, i.e. all samples classified as 1), where $P$ is the number of actual positive samples and $N$ is the total number of samples. 
 For a decision-threshold of 1 (i.e. all samples classified as 0) the precision is technically undefined, whereas the recall is 1.
 
 <details>
