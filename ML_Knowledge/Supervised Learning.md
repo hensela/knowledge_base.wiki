@@ -74,7 +74,7 @@ $$z_i = \theta_0 + \theta_1 x_1^i +...+ \theta_𝑚 x_m^i$$
  
 Our prediction will be (sigmoid function):
 
-$$h_{\theta} \left( x^i \right) = \frac{1}{1 + e^{−z^i}}$$
+$$h_{\theta} \left( x^i \right) = \frac{1}{1 + e^{−z_i}}$$
 
 The cost function to use is the log-loss / binary cross-entropy:
 
