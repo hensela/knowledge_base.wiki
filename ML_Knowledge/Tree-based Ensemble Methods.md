@@ -170,7 +170,7 @@ _AdaBoost stands for "Adaptive Boosting"_
   
   **Iteration:** for $`m = 1,...,M`$
   1. Compute the _pseudo residuals_ for $`i=1,..., N`$: \
-  $$r_{i,m} = - \frac{\partial L(y_i, F(x_i))}{\partial F(x_i)} \Bigg|_{F(x)=F_{m-1}(x)}$$
+  $`r_{i,m} = - \frac{\partial L(y_i, F(x_i))}{\partial F(x_i)} \Bigg|_{F(x)=F_{m-1}(x)}`$ \
   Note that $`L`$ is the MSE function, then the $`r_{i,m} = y_i -  F_{m-1}(x_i)`$ are just the residuals.
   
   2. Fit a regression tree to predict the $`\{ r_{i,m} \}_{i=1}^{N}`$ and compute terminal regions (leaves) $`R_{j,m}`$ for $`j=1,..., J_m`$ (i.e. the number of leaves in the weak classifier fitted to the $`\{ r_{i,m} \}_{i=1}^{N}`$ is $`J_m`$)
