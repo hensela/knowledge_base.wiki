@@ -211,6 +211,8 @@ _XGBoost stands for "Extreme Gradient Boosting"_
   - `xgboost` [Python package](https://xgboost.readthedocs.io/en/latest/python/index.html)
 </details>
 
+$$\mathcal{L}_m = \sum_{i=1}^N{L \left( y_i, F_{m-1}(x_i) + F_m(x_i) \right)}$$
+
 <details>
   <summary>Algorithm (main ideas)</summary>
   
