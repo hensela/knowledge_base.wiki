@@ -96,20 +96,16 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 | Predicted positives | TP               | FP               |
 | Predicted negatives | FN               | FN               |
 
-- **Accuracy** = $\frac{𝑇𝑃+𝑇𝑁}{𝑇𝑃+𝐹𝑃+𝐹𝑁+𝑇𝑁}$
-
+- **Accuracy** = $\frac{𝑇𝑃+𝑇𝑁}{𝑇𝑃+𝐹𝑃+𝐹𝑁+𝑇𝑁}$ \
   Good measure when target variable classes are balanced
 
-- **Precision** = $\frac{𝑇𝑃}{𝑇𝑃+𝐹𝑃} = \frac{TP}{ \text{predicted positives} }$
-
+- **Precision** = $\frac{𝑇𝑃}{𝑇𝑃+𝐹𝑃} = \frac{TP}{ \text{predicted positives} }$ \
   Minimizes False Positives
 
-- **Recall/Sensitivity** = $TPR = \frac{𝑇𝑃}{𝑇𝑃+𝐹𝑁} = \frac{𝑇𝑃}{ \text{actual positives}}$
-
+- **Recall/Sensitivity** = $TPR = \frac{𝑇𝑃}{𝑇𝑃+𝐹𝑁} = \frac{𝑇𝑃}{ \text{actual positives}}$ \
   Minimizes False Negatives
 
-- **Specificity** = $\frac{𝑇𝑁}{𝑇𝑁+𝐹𝑃} = \frac{𝑇𝑁}{\text{actual negatives}}$
-
+- **Specificity** = $\frac{𝑇𝑁}{𝑇𝑁+𝐹𝑃} = \frac{𝑇𝑁}{\text{actual negatives}}$ \
   Minimizes False Positives (opposite of Recall: switch classes)
 
 - **F1-score** = 2×Precision × RecallPrecision + Recall
@@ -123,6 +119,12 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 - measures area under the ROC curve, the higher the better (between 0 and 1)
 - represents the probability that a random positive example is positioned to the "right" of a random negative example
 - it's scale invariant and classification-threshold invariant
+
+**PR_AUC:** Average precision score
+
+See [sklearn.metrics.average_precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
+
+Summarizes the precision-recall curve.
 
 **Log-loss / binary cross-entropy:** see [sklearn.metrics.log_loss](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.log_loss.html)
 
