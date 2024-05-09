@@ -118,10 +118,17 @@ We cannot use mean squared error as a loss function, as it's non-convex in this 
 
 The ROC curve starts at $(0,0)$ (for a decision-threshold of 1, i.e. all samples classified as 0) and ends at $(1,1)$ (for a decision-threshold of 0, i.e. all samples classified as 1).
 
-**AUC:** Area under the curve
+**AUC-ROC:** Area under the curve
 - measures area under the ROC curve, the higher the better (between 0 and 1)
 - represents the probability that a random positive example is positioned to the "right" of a random negative example
 - it's scale invariant and classification-threshold invariant
+
+Consider a random model that outputs confidences following a uniform distribution in $[0, 1]$.
+In this case, at threshold $t \in [0, 1]$
+- $\text{TPR}(t) = \frac{TP}{\text{actual positives}} = \frac{(1-t)P}{P} = 1-t$
+- $\text{FPR}(t) = \frac{FP}{\text{actual negatives}} = \frac{predicted pos. - TP}{N - P} = \frac{(1-t)N - (1-t)P}{N-P} = 1-t$ 
+
+Hence, at threshold $t$ the ROC curve plots a point at $(1-t, 1-t)$, leading to a diagonal line and AUC-ROC of $\frac{1}{2}$.
 
 **AUC-PR:** Area under the precision-recall curve
 
