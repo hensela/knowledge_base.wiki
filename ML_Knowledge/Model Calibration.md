@@ -72,6 +72,18 @@ $$AdaECE = \sum_{i=1}^M{ \frac{|B_i|}{N} \left| A_i - C_i \right| }$$
 
 ### Classwise Expected Calibration Error
 
+The ECE metric only considers the probability of the predicted class, without considering the other scores in the softmax distribution in case of a multi-class problem. 
+A stronger definition of calibration would require the probabilities of all the classes in the softmax distribution to be calibrated.
+This can be achieved with a simple classwise extension of the ECE metric.
+
+Denote:
+- $K$ the number of classes
+- $B_{ij}$ the set of sample of class $j$ in bin $i$
+- $A_{ij} = \frac{1}{|B_{ij}|} \sum_{k \in B_{ij}}{ \mathbb{1}(j = y_k) }$
+- $C_{ij} = \frac{1}{|B_{ij}|} \sum_{k \in B_{ij}}{ \hat{p}_{kj} }$
+
+Then:
+$$ClasswiseECE = \frac{1}{K} \sum_{i=1}^M \sum_{j=1}^K{ \frac{|B_{ij}|}{N} \left| A_{ij} - C_{ij} \right| }$$
 
 
 ## References
