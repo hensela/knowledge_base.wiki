@@ -46,6 +46,7 @@ The ROC curve starts at $(0,0)$ (for a decision-threshold of 1, i.e. all samples
 <summary><b>Random model AUC-ROC</b></summary>
 Consider a random model that outputs confidences following a uniform distribution in $[0, 1]$.
 In this case, at threshold $t \in [0, 1]$
+
 - $\text{TPR}(t) = \frac{TP}{\text{actual positives}} = \frac{(1-t)P}{P} = 1-t$
 - $\text{FPR}(t) = \frac{FP}{\text{actual negatives}} = \frac{predicted pos. - TP}{N - P} = \frac{(1-t)N - (1-t)P}{N-P} = 1-t$ 
 
@@ -66,6 +67,7 @@ For a decision-threshold of 1 (i.e. all samples classified as 0) the precision i
 <summary><b>Random model AUC-PR</b></summary>
 Consider a random model that outputs confidences following a uniform distribution in $[0, 1]$.
 In this case, at threshold $t \in [0, 1]$
+
 - $\text{precision}(t) = \frac{TP}{\text{predicted positives}} = \frac{(1-t)P}{(1-t)N} = \frac{P}{N}$
 - $\text{recall}(t) = \frac{TP}{\text{actual positives}} = \frac{(1-t)P}{P} = 1-t$ 
 
