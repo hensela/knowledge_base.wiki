@@ -222,6 +222,8 @@ _XGBoost stands for "Extreme Gradient Boosting"_
 
   $$\mathcal{L}_m = \sum_{i=1}^N{ L \left( y_i, F_{m-1}(x_i) + F_m(x_i) \right) }$$
 
+  TEST:
+
   $$−\frac{1}{N} \sum_{𝑖=1}^𝑁{ \left[ 𝑦_𝑖 𝑙𝑜𝑔(𝑝(𝑥_𝑖))+(1−𝑦_𝑖) 𝑙𝑜𝑔 (1−𝑝(𝑥_𝑖)) \right] }$$
   
   XGBoost adds regularization terms, leading to the following optimization objective in the $`m`$-th iteration:
