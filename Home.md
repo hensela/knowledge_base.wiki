@@ -35,6 +35,8 @@
 * Model assessment:
   * Overview of different error metrics with their trade-offs
   * <s>Model calibration</s>
+  * Interpretable ML:
+    * [Permutation feature importance](https://christophm.github.io/interpretable-ml-book/feature-importance.html)
 * Deep learning:
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
