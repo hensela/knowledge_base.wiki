@@ -45,6 +45,8 @@
   * Autoencoders
   * Generative models
   * Multi-armed bandits and reinforcement learning
+  * Recurrent neural networks
+  * Convolutional neural networks
 * Statistics
   * <s>Power Analysis and Type I vs Type II errors</s>
   * Summary of different hypothesis tests and when to use them
