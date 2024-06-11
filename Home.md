@@ -40,6 +40,7 @@
 * Deep learning:
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
+  * Epoch vs batch and considerations for choosing the batch size
   * Attention
   * Autoencoders
   * Generative models
