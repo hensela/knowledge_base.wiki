@@ -36,20 +36,14 @@
   * Ranking systems along with their pitfalls (e.g. position bias)
 * Model assessment:
   * Overview of different error metrics with their trade-offs
-  * <s>Model calibration</s>
   * Interpretable ML:
     * [Permutation feature importance](https://christophm.github.io/interpretable-ml-book/feature-importance.html)
 * Deep learning:
-  * <s>Summary of backpropagation</s>
-  * <s>Different activation functions</s>
   * Epoch vs batch and considerations for choosing the batch size
-  * <s>Transformers (in particular: Attention)</s>
-  * <s>Autoencoders</s>
   * Multi-armed bandits and reinforcement learning
   * Recurrent neural networks
   * Convolutional neural networks
 * Statistics
-  * <s>Power Analysis and Type I vs Type II errors</s>
   * Summary of different hypothesis tests and when to use them
   * Mixed linear models
   * Causal inference basics
