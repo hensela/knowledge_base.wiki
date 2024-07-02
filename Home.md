@@ -12,6 +12,7 @@
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
   * [[Autoencoders|Autoencoders]]
+  * [[Transformers|Transformers]]
 * Model Assessment
   * [[Model Performance Metrics|Model Performance Metrics]] 
   * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
@@ -42,8 +43,7 @@
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
   * Epoch vs batch and considerations for choosing the batch size
-  * Transformers
-    * Attention
+  * <s>Transformers (in particular: Attention)</s>
   * <s>Autoencoders</s>
   * Multi-armed bandits and reinforcement learning
   * Recurrent neural networks

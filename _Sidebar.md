@@ -12,6 +12,7 @@
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
   * [[Autoencoders|Autoencoders]]
+  * [[Transformers|Transformers]]
 * Model Assessment
   * [[Model Performance Metrics|Model Performance Metrics]] 
   * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]

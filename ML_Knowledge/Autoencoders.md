@@ -11,9 +11,10 @@ The idea behind their architecture is to map the input data into a lower-dimensi
 - **Bottleneck:** The lower-dimensional latent space to which the input data is mapped via the encoder is known as "bottleneck".
 - **Decoder:** The decoder maps lower-dimensional representation back to a higher dimension, typically the same dimension as the original input.
 
+The model is typically trained on some variant of reconstruction error, which forces the output to be as similar as possible to the input.
+
 [[/images/autoencoder_architecture.png|Autoencoder Architecture]]
 
-The model is typically trained on some variant of reconstruction error, which forces the output to be as similar as possible to the input.
 
 #### Applications
 
@@ -31,7 +32,7 @@ Therefore, autoencoders can be used in hard ML problems as *auxiliary learning t
 
 
 
-#### Sources
+#### References
 
 - Machine Learning Design Patterns (2021, Lakshman, Robinson, Munn): Chapter 2, Design Pattern 2: Embeddings
 
