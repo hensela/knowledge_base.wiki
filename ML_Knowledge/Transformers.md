@@ -15,7 +15,7 @@ Additionally, transformers rely on embedding layers, coupled with positional enc
 
 - **Embedding layer with positional encoding:** Input tokens are embedded into a lower-dimensional space and a term accounting for their position in the input sequence is added. The embedding of input tokens considers one token at a time, no interactions between tokens are learned.
 - **Encoder:** The encoder is composed of a stack of identical layers, each consisting of two main components:
-  - **Multi-head self-attention:** The attentiion mechanism allows the model to learn the "context" of each token in relation to every other token The softmax function is applied to the output vector. The term "multi-head" relates to the fact that the attention mechanism is applied multiple times in parallel (in the same architecture but with separate trained weights) to the same input and the results are concatenated (i.e. the output vectors of the different heads are added up).
+  - **Multi-head self-attention:** The attentiion mechanism allows the model to learn the "context" of each token in relation to every other token. The term "multi-head" relates to the fact that the attention mechanism is applied multiple times in parallel (in the same architecture but with separate trained weights) to the same input and the results are concatenated.
   - **Position-wise feed-forward network:** A "position" refers to the output vector of a single (embedded) token after applying the multi-head self-attention mechanism. Each position is fed through an independent multi-layer perceptron (i.e. we still get the same number of multidimensional vectors as are input to this stage, which is equal to the number of input tokens we started with).
 - **Decoder:** The decoder also consists of a stack of identical layers, which are applied to the output sequence up until this point. Note that the goal of the model is to predict the next token, one at a time. Therefore, at training time, for a given complete output sequence care has to be taken to avoid target leakage from subsequent tokens following the intermediate token that is currently to be predicted.
   - **Masked multi-head self-attention:** Again, the model learns the "context" of each token in the output sequence with every other token. However, "masking" prevents attending to future tokens in the sequence during training, by setting attention logits of future tokens to minus infinity before applying softmax.
@@ -58,7 +58,7 @@ Parsing out the matrix multiplications in the attention mechanism:
 [[/images/attention_values.png|Attention: Values]]
 
 The multi-head mechanism applies the above procedure multiple times in parallel, each time learning different query, key, and value matrices.
-Adding results from multiple attention heads enables the model to jointly attend information from different representation subspaces.
+Concatenating (e.g. adding) results from multiple attention heads enables the model to jointly attend information from different representation subspaces.
 
 
 
