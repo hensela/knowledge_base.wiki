@@ -11,6 +11,7 @@
 * Deep Learning
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
+  * [[Autoencoders|Autoencoders]]
 * Model Assessment
   * [[Model Performance Metrics|Model Performance Metrics]] 
   * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]

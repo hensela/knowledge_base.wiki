@@ -11,6 +11,7 @@
 * Deep Learning
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
+  * [[Autoencoders|Autoencoders]]
 * Model Assessment
   * [[Model Performance Metrics|Model Performance Metrics]] 
   * [[Partial Dependence and Individual Conditional Expectation|Partial Dependence and Individual Conditional Expectation plots]]
@@ -43,8 +44,7 @@
   * Epoch vs batch and considerations for choosing the batch size
   * Transformers
     * Attention
-  * Generative models
-    * Autoencoders
+  * <s>Autoencoders</s>
   * Multi-armed bandits and reinforcement learning
   * Recurrent neural networks
   * Convolutional neural networks
