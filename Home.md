@@ -41,9 +41,10 @@
   * <s>Summary of backpropagation</s>
   * <s>Different activation functions</s>
   * Epoch vs batch and considerations for choosing the batch size
-  * Attention
-  * Autoencoders
+  * Transformers
+    * Attention
   * Generative models
+    * Autoencoders
   * Multi-armed bandits and reinforcement learning
   * Recurrent neural networks
   * Convolutional neural networks
