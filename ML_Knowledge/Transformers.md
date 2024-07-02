@@ -44,7 +44,7 @@ $$
 - **Values (V):** Contain the information on how to combine the original embedded token with all the attention scores.
 - **$d_k$** is the dimension of the key-query space. This is also known as the *context size*, i.e. the number of tokens to be considered at once in the attention mechanism. The factor $\frac{1}{\sqrt{d_k}}$ is helpful for numerical stability.
 
-Parsing out the matrix multiplications in the attention mechanism: 
+Parsing out the matrix multiplications in the attention mechanism into separate steps: 
 - A matrix of *query* weights $W_Q$ is learned and multiplied with each embedded token $E_i$, resulting in query vectors $Q_i$ (for $i = 1, ..., d_k$).
 - Similarly, a matrix of *key* weights $W_K$ is learned and multiplied with each embedded token $E_i$, resulting in key vectors $K_i$.
 - Note that if $d_e$ is the dimension of the embedding space, then both $W_Q$ and $W_K$ are of dimension $d_k \times d_e$.
@@ -58,7 +58,8 @@ Parsing out the matrix multiplications in the attention mechanism:
 
 [[/images/attention_formula.png|Attention: Normalization and softmax]]
 
-test
+
+
 - Similar to the query and key matrices, a matrix of *value* weights $W_V$ is learned and multiplied with each embedded token $E_i$, resulting in value vectors $V_i$. Note that $W_V$ is a square matrix of dimension $d_e \times d_e$ (in practice to avoid too many trainable weights, it is factorized into two smaller matrices of dimensions $d_e \times d_k$ and $d_k \times d_e$, respectively).
 - For each embedded input token $E_i$, a weighted sum (weighted by the softmax'ed attention scores) of the value vectors is computed ($\Delta E_i$) and added to the original embedding $E_i$.
 
