@@ -42,7 +42,7 @@ $$
 - **Queries (Q):** Represent the current token for which the attention scores are calculated.
 - **Keys (K):** Represent all tokens in the sequence against which each query's attention is calculated.
 - **Values (V):** Contain the information on how to combine the original embedded token with all the attention scores.
-- **$d_k$** is the dimension of the key-query space. This is also known as the *context size*, i.e. the number of tokens to be considered at once in the attention mechanism. The factor $\frac{1}{\sqrt{d_k}}$ is helpful for numerical stability.
+- **$d_k$** is the dimension of the key-query space. The factor $\frac{1}{\sqrt{d_k}}$ is helpful for numerical stability.
 
 Parsing out the matrix multiplications in the attention mechanism into separate steps: 
 - A matrix of *query* weights $W_Q$ is learned and multiplied with each embedded token $E_i$, resulting in query vectors $Q_i$ (for $i = 1, ..., d_k$).
@@ -69,6 +69,9 @@ Parsing out the matrix multiplications in the attention mechanism into separate 
 The multi-head mechanism applies the above procedure multiple times in parallel, each time learning different query, key, and value matrices.
 Concatenating (e.g. adding) results from multiple attention heads enables the model to jointly attend information from different representation subspaces.
 
+Remark: The attention mechanism can only consider a limited number of tokens at once.
+This is known as the *context size*.
+While allowing for a bigger context size is beneficial for performance, scaling is challenging due to the increased number of parameters and therefore training cost.
 
 
 ### References
