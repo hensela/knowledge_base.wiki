@@ -11,6 +11,7 @@
 * Deep Learning
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
+  * [[DNN Model Tuning|DNN Model Tuning]]
   * [[Autoencoders|Autoencoders]]
   * [[Transformers|Transformers]]
 * Model Assessment
@@ -39,7 +40,6 @@
   * Interpretable ML:
     * [Permutation feature importance](https://christophm.github.io/interpretable-ml-book/feature-importance.html)
 * Deep learning:
-  * Epoch vs batch and considerations for choosing the batch size
   * Multi-armed bandits and reinforcement learning
   * Recurrent neural networks
   * Convolutional neural networks

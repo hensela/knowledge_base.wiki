@@ -11,6 +11,7 @@
 * Deep Learning
   * [[Backpropagation|Backpropagation]]
   * [[Activation Functions|Activation Functions]]
+  * [[DNN Model Tuning|DNN Model Tuning]]
   * [[Autoencoders|Autoencoders]]
   * [[Transformers|Transformers]]
 * Model Assessment
