@@ -1,8 +1,8 @@
-## Spark
+# Spark
 
-### Architecture and Core Concepts
+## Architecture and Core Concepts
 
-#### Apache Spark vs. Hadoop MapReduce:
+### Apache Spark vs. Hadoop MapReduce:
 
 Apache Spark is an open source, multi-language engine for distributed data processing.
 
@@ -11,7 +11,7 @@ Apache Spark is an open source, multi-language engine for distributed data proce
 - Spark's DAG scheduler allows for more efficient execution of workflows compared to the linear sequence of MapReduce stages
 - Spark provides a rich set of high-level APIs (Java, Scala, Python, R), making it easier to implement complex data processing tasks
 
-#### Spark Architecture
+### Spark Architecture
 
 Spark is based on a master-slave architecture with replication for fault-tolerance.
 The Driver node manages the SparkSession (or SparkContext in earlier versions), which establishes the connection to the Spark cluster.
@@ -21,13 +21,13 @@ Spark can run on different cluster managers, such as YARN, Apache Mesos or Kuber
 [[/images/spark_architecture.png|Spark Architecture]]
 
 
-#### Data Locality
+### Data Locality
 
 Data locality refers to the principle of moving computation close to where data resides, rather than moving data to where computation occurs.
 In distributed systems this is crucial for performance optimization, as it minimizes network I/O, which can be a major bottleneck.
 
 
-#### RDD vs. DataFrame
+### RDD vs. DataFrame
 
 RDD stands for "resilient distributed dataset".
 RDDs are lower-level (DataFrames are built based on RDDs) and schemaless, whereas DataFrames require a schema.
@@ -37,14 +37,14 @@ Also, DataFrames can be queried using SQL.
 The Catalyst optimizer is a key component of Spark SQL that automatically optimizes query execution plans.
 
 
-#### Lazy Evaluation in Spark
+### Lazy Evaluation in Spark
 
 There are two types of operations in Spark: Transformations (lazy) and Actions (eager).
 Lazy evaluation helps optimize the execution plan, as Spark can group transformations and optimize them before execution.
 It can also minimize data shuffling by combining operations where possible.
 
 
-#### Data Shuffling
+### Data Shuffling
 
 Shuffling in Spark refers to the process of redistributing data across different nodes and partitions.
 It occurs when Spark needs to redistribute data to perform operations such as joins, aggregations, and repartitions.
@@ -60,7 +60,7 @@ Shuffling works as follows:
 4. **Reduce phase:** Data is processed, typically involving aggregations or sorting.
 
 
-#### Caching and Persisting DataFrames
+### Caching and Persisting DataFrames
 
 **Caching:**
 Stores the DataFrame in memory for fast access.
@@ -74,9 +74,9 @@ More flexible than caching, as it allows for different storage levels, such as M
 **Unpersist** releases the cached data from memory: `df.unpersist()`
 
 
-### Pipeline Design and Implementation
+## Pipeline Design and Implementation
 
-#### Typical End-to-End Pipeline
+### Typical End-to-End Pipeline
 
 - **Data Ingestion** from multiple sources
 - **Data Cleaning and Transformation**
@@ -87,9 +87,9 @@ More flexible than caching, as it allows for different storage levels, such as M
 - **Orchestration** can be handled via Apache Airflow
 
 
-### Spark Job Optimizations
+## Spark Job Optimizations
 
-#### Best Practices
+### Best Practices
 
 - **DataFrames over RDDs:** DataFrames benefit from Catalyst optimization
 - **Caching and Persistence:** To avoid recomputation, if intermediate DataFrames are used multiple times
@@ -100,7 +100,7 @@ More flexible than caching, as it allows for different storage levels, such as M
 - **Optimize Resource Allocation:** Allocate resources appropriately, including the number of executors, executor cores, and executor memory, based on the workload
 - **Data Partitioning** Utilize partitioning to manage large datasets and improve query performance. Note that too few partitions can cause data skew, while too many partitions can cause insufficient parallelism.
 
-#### Handling Data Skew
+### Handling Data Skew
 
 Data skew occurs when certain keys in a dataset have a significantly higher frequency than others, causing an uneven distribution of data across partitions.
 This can lead to inefficient processing, with some nodes being overloaded and others underutilized.
@@ -114,7 +114,7 @@ Strategies to handle data skew:
 - **Pre-Aggregating:** Depending on the situation, data may be pre-aggregated to reduce the volume that needs to be shuffled across the network.
 
 
-#### Monitoring
+### Monitoring
 
 - **Spark UI:** Provides real-time information about job execution, including stages, tasks, memory usage, data shuffling. It is useful for identifying bottlenecks, task distribution, and resource utilization. 
 - **Ganglia and Grafana:** Can be integrated with Spark to provide detailed metrics about cluster health, including CPU, memory, and network usage. They help in identifying hardware bottlenecks and resource contention.
@@ -124,9 +124,9 @@ Strategies to handle data skew:
 - **Cost Monitoring:** For cloud deployments, use cost monitoring tools to track resource usage and costs.
 
 
-### Using PySpark for Machine Learning
+## Using PySpark for Machine Learning
 
-#### Advantages
+### Advantages
 
 - **Scalability:** PySpark can handle large-scale data and distribute computation across a cluster, making it suitable for big data ML tasks
 - **Unified API:** PySpark provides a unified API for data manipulation and ML
@@ -134,7 +134,7 @@ Strategies to handle data skew:
 - **In-Memory Processing:** Speeds up iterative algorithms in ML
 
 
-#### Limitations
+### Limitations
 
 - **Limited Model Library:** PySpark MLlib provides a range of algorithms, but is not as extensive as scikit-learn, Tensorflow or PyTorch
 - **Less Flexibility:** MLlib doesn't support deep learning models or custom algorithms
