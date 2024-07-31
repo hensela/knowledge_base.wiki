@@ -27,6 +27,10 @@
 * [[Concurrency and parallel computing|Concurrency and parallel computing]]
 
 
+#### Data Engineering
+* [[Spark Distributed Data Processing|Spark]]
+
+
 
 ## Ideas for addition
 * Supervised learning: 
