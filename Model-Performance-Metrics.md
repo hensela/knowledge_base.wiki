@@ -78,10 +78,10 @@ The precision-recall curve ends at $(1, \frac{\text{P}}{\text{N}})$  (for a deci
 Consider a random model that outputs confidences following a uniform distribution in $[0, 1]$.
 In this case, at threshold $t \in [0, 1]$
 
-- $\text{precision}(t) = \frac{TP}{\text{predicted positives}} = \frac{(1-t)P}{(1-t)(N+P)} = \frac{P}{N+P}$
+- $\text{precision}(t) = \frac{TP}{\text{predicted positives}} = \frac{(1-t)P}{(1-t)(P+N)} = \frac{P}{P+N}$
 - $\text{recall}(t) = \frac{TP}{\text{actual positives}} = \frac{(1-t)P}{P} = 1-t$ 
 
-Hence, at threshold $t$ it plots a point at $(1-t, \frac{P}{N})$, leading to a horizontal line and AUC-PR of $\frac{P}{N}$.
+Hence, at threshold $t$ it plots a point at $(1-t, \frac{P}{P+N})$, leading to a horizontal line and AUC-PR of $\frac{P}{P+N}$.
 </details>
 
 
