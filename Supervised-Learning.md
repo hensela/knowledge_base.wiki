@@ -4,8 +4,11 @@
 <summary><b>Details</b></summary>
 
 - Calculate distances between new input all the training data points
+    - typically the *Mahalanobis* distance is used ($M$ is a positive definite matrix): $d_M(x,y) := \sqrt{(x-y)^TM(x-y)}$. This is the Euclidean distance for $M=id$.
 - Sort the distances and determine the $𝑘$ nearest neighbors
 - Analyze the category of those neighbors and assign the category for the new data point based on majority vote
+
+**Issues:** KNN does not work well for high dimensional inputs due to the *curse of dimensionality*. The volume of space grows exponentially fast with the dimension, so one has to look far away in space to find nearest neighbors.
 
 </details>
 
